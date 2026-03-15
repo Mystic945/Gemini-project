@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+backend/token.json
+backend/credentials.json
+dist/
+.DS_Store
+*.egg-info/
+.venv/
+venv/
