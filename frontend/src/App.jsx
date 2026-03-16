@@ -3,7 +3,7 @@ import ChatInterface from './components/ChatInterface'
 import TaskPanel from './components/TaskPanel'
 import SchedulePanel from './components/SchedulePanel'
 
-const API = '/api'
+const API = 'https://repo-flowmindfinal-production.up.railway.app'
 
 export default function App() {
   const [tasks, setTasks]       = useState([])
